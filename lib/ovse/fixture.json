@@ -1,0 +1,8 @@
+{
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAIhqW+SdEYynJocnU9fL+WXuCaFFDB+w3LsMDU4tkXfw=\n-----END PUBLIC KEY-----\n",
+  "signature": "vFzRU9l9J5uBv7BApIgtPTntYLDFbeAdrBEMluib9TgAIgTgvIbxq26V6hyTtOe2b5+ue3XH6Dp+cnfESsnvAA==",
+  "samples": {
+    "signed": "<SyntheticOVSE version=\"1\"><Scenario>synthetic-001</Scenario><Purpose>signature-integrity-demo</Purpose></SyntheticOVSE>",
+    "altered": "<SyntheticOVSE version=\"1\"><Scenario>synthetic-002</Scenario><Purpose>signature-integrity-demo</Purpose></SyntheticOVSE>"
+  }
+}
